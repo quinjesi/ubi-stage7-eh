@@ -1,0 +1,19 @@
+=== identity-labuser.txt ===
+{
+    "UserId": "AIDA4Q6H4LMI6V42EQBOS",
+    "Account": "861023263505",
+    "Arn": "arn:aws:iam::861023263505:user/lab-user"
+}
+
+=== identity-deployer.txt ===
+{
+    "UserId": "AIDA4Q6H4LMI25JHNAS6J",
+    "Account": "861023263505",
+    "Arn": "arn:aws:iam::861023263505:user/deployer"
+}
+
+
+=== enum-baseline-policies.txt ===
+
+aws: [ERROR]: An error occurred (AccessDenied) when calling the ListAttachedUserPolicies operation: User: arn:aws:iam::861023263505:user/lab-user is not authorized to perform: iam:ListAttachedUserPolicies on resource: user lab-user because no identity-based policy allows the iam:ListAttachedUserPolicies action
+

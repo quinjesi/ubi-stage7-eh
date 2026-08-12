@@ -1,0 +1,47 @@
+=== escalation-createfunction.txt ===
+{
+    "FunctionName": "ubi0300-reader",
+    "FunctionArn": "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader",
+    "Runtime": "python3.12",
+    "Role": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+    "Handler": "lambda_function.handler",
+    "CodeSize": 381,
+    "Description": "",
+    "Timeout": 15,
+    "MemorySize": 128,
+    "LastModified": "2026-08-11T10:51:20.501+0000",
+    "CodeSha256": "2Gmfq7nz5NSDPBJ8TpniaxqyY7CXQAac+Y4ar1JtolY=",
+    "Version": "$LATEST",
+    "TracingConfig": {
+        "Mode": "PassThrough"
+    },
+    "RevisionId": "6940fb01-209d-4ddd-a125-1a8f5ecdb53d",
+    "State": "Pending",
+    "StateReason": "The function is being created.",
+    "StateReasonCode": "Creating",
+    "PackageType": "Zip",
+    "Architectures": [
+        "x86_64"
+    ],
+    "EphemeralStorage": {
+        "Size": 512
+    },
+    "SnapStart": {
+        "ApplyOn": "None",
+        "OptimizationStatus": "Off"
+    },
+    "RuntimeVersionConfig": {
+        "RuntimeVersionArn": "arn:aws:lambda:af-south-1::runtime:fb4a5cbb4aeb1909cf946882192e0e708d8756b3a866c3ab89a3cfcfffeca7bc"
+    },
+    "LoggingConfig": {
+        "LogFormat": "Text",
+        "LogGroup": "/aws/lambda/ubi0300-reader"
+    }
+}
+
+=== escalation-invoke.txt ===
+
+aws: [ERROR]: An error occurred (AccessDeniedException) when calling the Invoke operation: User: arn:aws:iam::861023263505:user/lab-user is not authorized to perform: lambda:InvokeFunction on resource: arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader because no identity-based policy allows the lambda:InvokeFunction action
+
+=== escalation-invoke-result.txt ===
+{"statusCode": 200, "body": "flag-ubi0300-8f3a21"}

@@ -1,0 +1,3 @@
+=== attack-test-negative.txt ===
+
+aws: [ERROR]: An error occurred (AccessDeniedException) when calling the CreateFunction operation: User: arn:aws:sts::861023263505:assumed-role/ubi0300-entry/remediation-test is not authorized to perform: iam:PassRole on resource: arn:aws:iam::861023263505:role/ubi0300-lambda-reader because no identity-based policy allows the iam:PassRole action

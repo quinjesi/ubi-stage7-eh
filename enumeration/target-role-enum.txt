@@ -1,0 +1,45 @@
+=== enum-target-role.txt ===
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "ubi0300-lambda-reader",
+        "RoleId": "AROA4Q6H4LMITVJB7PK2V",
+        "Arn": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+        "CreateDate": "2026-08-11T10:34:33+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "lambda.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "Tags": [
+            {
+                "Key": "Range",
+                "Value": "ubi0300"
+            },
+            {
+                "Key": "Synthetic",
+                "Value": "true"
+            },
+            {
+                "Key": "Programme",
+                "Value": "NetForge"
+            }
+        ],
+        "RoleLastUsed": {}
+    }
+}
+
+=== enum-target-policies.txt ===
+{
+    "PolicyNames": [
+        "terraform-20260811103437009900000002"
+    ]
+}

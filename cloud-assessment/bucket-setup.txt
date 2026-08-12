@@ -1,0 +1,13 @@
+=== cloudtrail-preexisting-check.txt ===
+{
+    "trailList": []
+}
+
+=== trail-bucket-create.txt ===
+{
+    "Location": "http://ubi-cloudtrail-logs-0300.s3.amazonaws.com/",
+    "BucketArn": "arn:aws:s3:::ubi-cloudtrail-logs-0300"
+}
+
+=== trail-bucket-policy.txt ===
+{"Version":"2012-10-17","Statement":[{"Sid":"AWSCloudTrailAclCheck","Effect":"Allow","Principal":{"Service":"cloudtrail.amazonaws.com"},"Action":"s3:GetBucketAcl","Resource":"arn:aws:s3:::ubi-cloudtrail-logs-0300","Condition":{"StringEquals":{"aws:SourceArn":"arn:aws:cloudtrail:af-south-1:861023263505:trail/ubi-stage7-trail"}}},{"Sid":"AWSCloudTrailWrite","Effect":"Allow","Principal":{"Service":"cloudtrail.amazonaws.com"},"Action":"s3:PutObject","Resource":"arn:aws:s3:::ubi-cloudtrail-logs-0300/AWSLogs/861023263505/*","Condition":{"StringEquals":{"aws:SourceArn":"arn:aws:cloudtrail:af-south-1:861023263505:trail/ubi-stage7-trail","s3:x-amz-acl":"bucket-owner-full-control"}}}]}

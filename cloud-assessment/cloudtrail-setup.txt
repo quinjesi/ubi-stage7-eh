@@ -1,0 +1,88 @@
+=== trail-create.txt ===
+{
+    "Name": "ubi-stage7-trail",
+    "S3BucketName": "ubi-cloudtrail-logs-0300",
+    "IncludeGlobalServiceEvents": true,
+    "IsMultiRegionTrail": true,
+    "TrailARN": "arn:aws:cloudtrail:af-south-1:861023263505:trail/ubi-stage7-trail",
+    "LogFileValidationEnabled": false,
+    "IsOrganizationTrail": false
+}
+
+
+=== trail-event-selectors.txt ===
+{
+    "TrailARN": "arn:aws:cloudtrail:af-south-1:861023263505:trail/ubi-stage7-trail",
+    "EventSelectors": [
+        {
+            "ReadWriteType": "All",
+            "IncludeManagementEvents": true,
+            "DataResources": [
+                {
+                    "Type": "AWS::S3::Object",
+                    "Values": [
+                        "arn:aws:s3:::netforge-ubi0300-0300c/"
+                    ]
+                },
+                {
+                    "Type": "AWS::Lambda::Function",
+                    "Values": [
+                        "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader"
+                    ]
+                }
+            ],
+            "ExcludeManagementEventSources": []
+        }
+    ]
+}
+
+=== cloudtrail-event-selectors-check.txt ===
+{
+    "TrailARN": "arn:aws:cloudtrail:af-south-1:861023263505:trail/ubi-stage7-trail",
+    "EventSelectors": [
+        {
+            "ReadWriteType": "All",
+            "IncludeManagementEvents": true,
+            "DataResources": [
+                {
+                    "Type": "AWS::S3::Object",
+                    "Values": [
+                        "arn:aws:s3:::netforge-ubi0300-0300c/"
+                    ]
+                },
+                {
+                    "Type": "AWS::Lambda::Function",
+                    "Values": [
+                        "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader"
+                    ]
+                }
+            ],
+            "ExcludeManagementEventSources": []
+        }
+    ]
+}
+
+=== cloudtrail-status.txt ===
+{
+    "IsLogging": true,
+    "StartLoggingTime": "2026-08-11T11:23:17.101000+01:00",
+    "LatestDeliveryAttemptTime": "",
+    "LatestNotificationAttemptTime": "",
+    "LatestNotificationAttemptSucceeded": "",
+    "LatestDeliveryAttemptSucceeded": "",
+    "TimeLoggingStarted": "2026-08-11T10:23:17Z",
+    "TimeLoggingStopped": ""
+}
+
+=== cloudtrail-status2.txt ===
+{
+    "IsLogging": true,
+    "LatestDeliveryTime": "2026-08-11T11:30:59.439000+01:00",
+    "StartLoggingTime": "2026-08-11T11:23:17.101000+01:00",
+    "LatestDeliveryAttemptTime": "2026-08-11T10:30:59Z",
+    "LatestNotificationAttemptTime": "",
+    "LatestNotificationAttemptSucceeded": "",
+    "LatestDeliveryAttemptSucceeded": "2026-08-11T10:30:59Z",
+    "TimeLoggingStarted": "2026-08-11T10:23:17Z",
+    "TimeLoggingStopped": ""
+}

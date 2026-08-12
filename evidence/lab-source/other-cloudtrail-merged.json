@@ -1,0 +1,503 @@
+{
+  "Events": [
+    {
+      "EventId": "781b53bb-233a-496d-a51f-d971d7e53292",
+      "EventName": "CreateFunction20150331",
+      "ReadOnly": "false",
+      "AccessKeyId": "ASIA4Q6H4LMIT6WF2RWQ",
+      "EventTime": "2026-08-11T11:51:20+01:00",
+      "EventSource": "lambda.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [
+        {
+          "ResourceType": "AWS::Lambda::Function",
+          "ResourceName": "ubi0300-reader"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMIV2D2UVFCV:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMIT6WF2RWQ\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMIV2D2UVFCV\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-11T10:39:30Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-11T10:51:20Z\",\"eventSource\":\"lambda.amazonaws.com\",\"eventName\":\"CreateFunction20150331\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.187\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,g,Z,E cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#lambda.create-function\",\"requestParameters\":{\"functionName\":\"ubi0300-reader\",\"runtime\":\"python3.12\",\"role\":\"arn:aws:iam::861023263505:role/ubi0300-lambda-reader\",\"handler\":\"lambda_function.handler\",\"code\":{},\"timeout\":15,\"publish\":false,\"environment\":{}},\"responseElements\":{\"functionName\":\"ubi0300-reader\",\"functionArn\":\"arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader\",\"runtime\":\"python3.12\",\"role\":\"arn:aws:iam::861023263505:role/ubi0300-lambda-reader\",\"handler\":\"lambda_function.handler\",\"codeSize\":381,\"description\":\"\",\"timeout\":15,\"memorySize\":128,\"lastModified\":\"2026-08-11T10:51:20.501+0000\",\"codeSha256\":\"2Gmfq7nz5NSDPBJ8TpniaxqyY7CXQAac+Y4ar1JtolY=\",\"version\":\"$LATEST\",\"environment\":{},\"tracingConfig\":{\"mode\":\"PassThrough\"},\"revisionId\":\"6940fb01-209d-4ddd-a125-1a8f5ecdb53d\",\"state\":\"Pending\",\"stateReason\":\"The function is being created.\",\"stateReasonCode\":\"Creating\",\"packageType\":\"Zip\",\"architectures\":[\"x86_64\"],\"ephemeralStorage\":{\"size\":512},\"snapStart\":{\"applyOn\":\"None\",\"optimizationStatus\":\"Off\"},\"runtimeVersionConfig\":{\"runtimeVersionArn\":\"arn:aws:lambda:af-south-1::runtime:fb4a5cbb4aeb1909cf946882192e0e708d8756b3a866c3ab89a3cfcfffeca7bc\"},\"loggingConfig\":{\"logFormat\":\"Text\",\"logGroup\":\"/aws/lambda/ubi0300-reader\"}},\"requestID\":\"f7da3762-d341-484e-a1ac-bf19324452c0\",\"eventID\":\"781b53bb-233a-496d-a51f-d971d7e53292\",\"readOnly\":false,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"lambda.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "015f20bf-fe21-497c-8b77-cf47aed45651",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMIT6WF2RWQ",
+      "EventTime": "2026-08-11T11:48:34+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMIV2D2UVFCV:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMIT6WF2RWQ\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMIV2D2UVFCV\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-11T10:39:30Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-11T10:48:34Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.187\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,E,g,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjQ0NTMxNDgzNTpSOlBCQzBEVUxx\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"05314cc9-9034-44a9-9a6e-2f1562e260af\",\"eventID\":\"015f20bf-fe21-497c-8b77-cf47aed45651\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "a4e6528b-589a-4af4-979d-507b4a578319",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMIT6WF2RWQ",
+      "EventTime": "2026-08-11T11:44:02+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMIV2D2UVFCV:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMIT6WF2RWQ\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMIV2D2UVFCV\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-11T10:39:30Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-11T10:44:02Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.187\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,Z,b,g cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjQ0NTA0Mjc5OTpSOlAwdWxiV0dQ\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"0c23d5e5-cf71-4702-8046-432a881a6c36\",\"eventID\":\"a4e6528b-589a-4af4-979d-507b4a578319\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "6e4513a1-5f42-4d9f-b696-0b10a31bac83",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMIR7W55354",
+      "EventTime": "2026-08-08T15:06:58+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMIRNOMNB4OA:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMIR7W55354\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMIRNOMNB4OA\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T13:59:36Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T14:06:58Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,E,g,b cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5ODAxODA1NDpSOmE3WWxLTUZG\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"5a18502e-751a-4b26-a965-a56932b8af85\",\"eventID\":\"6e4513a1-5f42-4d9f-b696-0b10a31bac83\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "7927c7ee-dcf1-4e68-bd17-370e82eed569",
+      "EventName": "CreateFunction20150331",
+      "ReadOnly": "false",
+      "AccessKeyId": "ASIA4Q6H4LMIR7W55354",
+      "EventTime": "2026-08-08T15:06:07+01:00",
+      "EventSource": "lambda.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [
+        {
+          "ResourceType": "AWS::Lambda::Function",
+          "ResourceName": "ubi0300-reader"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMIRNOMNB4OA:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMIR7W55354\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMIRNOMNB4OA\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T13:59:36Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T14:06:07Z\",\"eventSource\":\"lambda.amazonaws.com\",\"eventName\":\"CreateFunction20150331\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,E,g,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#lambda.create-function\",\"requestParameters\":{\"functionName\":\"ubi0300-reader\",\"runtime\":\"python3.12\",\"role\":\"arn:aws:iam::861023263505:role/ubi0300-lambda-reader\",\"handler\":\"lambda_function.handler\",\"code\":{},\"timeout\":15,\"publish\":false,\"environment\":{}},\"responseElements\":{\"functionName\":\"ubi0300-reader\",\"functionArn\":\"arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader\",\"runtime\":\"python3.12\",\"role\":\"arn:aws:iam::861023263505:role/ubi0300-lambda-reader\",\"handler\":\"lambda_function.handler\",\"codeSize\":381,\"description\":\"\",\"timeout\":15,\"memorySize\":128,\"lastModified\":\"2026-08-08T14:06:07.240+0000\",\"codeSha256\":\"MbusYn9xte83WVJ0x0DBR6vtBTq5ULS1nMHKtXe0p7g=\",\"version\":\"$LATEST\",\"environment\":{},\"tracingConfig\":{\"mode\":\"PassThrough\"},\"revisionId\":\"72b96e8e-4628-4b1d-9f15-2a7cb06a6812\",\"state\":\"Pending\",\"stateReason\":\"The function is being created.\",\"stateReasonCode\":\"Creating\",\"packageType\":\"Zip\",\"architectures\":[\"x86_64\"],\"ephemeralStorage\":{\"size\":512},\"snapStart\":{\"applyOn\":\"None\",\"optimizationStatus\":\"Off\"},\"runtimeVersionConfig\":{\"runtimeVersionArn\":\"arn:aws:lambda:af-south-1::runtime:fb4a5cbb4aeb1909cf946882192e0e708d8756b3a866c3ab89a3cfcfffeca7bc\"},\"loggingConfig\":{\"logFormat\":\"Text\",\"logGroup\":\"/aws/lambda/ubi0300-reader\"}},\"requestID\":\"b1ac64a2-d834-4ba4-b4e6-fa7f9a02b79e\",\"eventID\":\"7927c7ee-dcf1-4e68-bd17-370e82eed569\",\"readOnly\":false,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"lambda.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "aa316f83-e7fe-4699-b3a7-41d52653bd61",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMIR7W55354",
+      "EventTime": "2026-08-08T15:00:33+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMIRNOMNB4OA:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMIR7W55354\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMIRNOMNB4OA\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T13:59:36Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T14:00:33Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,b,g,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5NzYzMzI3NTpSOnh4UEl6eGpq\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"4570d9fd-ddc0-4761-9cfe-f15dc31cb0d9\",\"eventID\":\"aa316f83-e7fe-4699-b3a7-41d52653bd61\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "95fe04a5-102a-4ace-a673-cba197ad8e12",
+      "EventName": "GetBucketPublicAccessBlock",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T12:32:26+01:00",
+      "EventSource": "s3.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T11:32:26Z\",\"eventSource\":\"s3.amazonaws.com\",\"eventName\":\"GetBucketPublicAccessBlock\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"[APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/s3#1.80.1 m/g]\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session is not authorized to perform: s3:GetBucketPublicAccessBlock on resource: \\\"arn:aws:s3:::netforge-ubi0300-0300b\\\" because no identity-based policy allows the s3:GetBucketPublicAccessBlock action\",\"requestParameters\":{\"publicAccessBlock\":\"\",\"bucketName\":\"netforge-ubi0300-0300b\",\"Host\":\"netforge-ubi0300-0300b.s3.af-south-1.amazonaws.com\"},\"responseElements\":null,\"additionalEventData\":{\"SignatureVersion\":\"SigV4\",\"CipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"bytesTransferredIn\":0,\"startTime\":1786188746476,\"AuthenticationMethod\":\"AuthHeader\",\"endTime\":1786188746480,\"x-amz-id-2\":\"pTdqF2gBCOTXa591HTKK2Z0QGcTHMAlfVg1YXqGOt4o327DkgKXKFE/8fStghzN3xZpCY603rtMMGikIOy9eQaESa1bJ5Q6Q\",\"httpStatusCode\":403,\"bytesTransferredOut\":513},\"requestID\":\"YFFH1VPG7ZK3K1QQ\",\"eventID\":\"95fe04a5-102a-4ace-a673-cba197ad8e12\",\"readOnly\":true,\"resources\":[{\"accountId\":\"861023263505\",\"type\":\"AWS::S3::Bucket\",\"ARN\":\"arn:aws:s3:::netforge-ubi0300-0300b\"}],\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"netforge-ubi0300-0300b.s3.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "cfc6c289-de1c-4b5d-807d-0cacbbeefc46",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T12:32:25+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T11:32:25Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/sts#1.33.20 m/g\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4ODc0NTg3MTpSOlJqcjQzbXJY\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"7a72f4c9-889a-4323-be7f-c10f6a1ff0db\",\"eventID\":\"cfc6c289-de1c-4b5d-807d-0cacbbeefc46\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"secp256r1\"}}"
+    },
+    {
+      "EventId": "d98fc15e-3c9f-4c2f-81f5-16fd3b9e1f08",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T12:32:25+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T11:32:25Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/sts#1.33.20 m/g\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4ODc0NTcxOTpSOmZxNVdwOVNp\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"d223b645-9ac0-44ec-b773-21b7409b4bd0\",\"eventID\":\"d98fc15e-3c9f-4c2f-81f5-16fd3b9e1f08\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"secp256r1\"}}"
+    },
+    {
+      "EventId": "8f8e4719-6448-44bd-8452-22d7d874e2b2",
+      "EventName": "LookupEvents",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T11:49:59+01:00",
+      "EventSource": "cloudtrail.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T10:49:59Z\",\"eventSource\":\"cloudtrail.amazonaws.com\",\"eventName\":\"LookupEvents\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,b,g,E cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#cloudtrail.lookup-events\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session is not authorized to perform: cloudtrail:LookupEvents because no identity-based policy allows the cloudtrail:LookupEvents action\",\"requestParameters\":null,\"responseElements\":null,\"requestID\":\"56187646-7723-43ce-9adb-99932f5def11\",\"eventID\":\"8f8e4719-6448-44bd-8452-22d7d874e2b2\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"cloudtrail.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "367c16fb-abf4-488b-a52e-468822cbb929",
+      "EventName": "FilterLogEvents",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T11:48:09+01:00",
+      "EventSource": "logs.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T10:48:09Z\",\"eventSource\":\"logs.amazonaws.com\",\"eventName\":\"FilterLogEvents\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,C,Z,E,g cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#logs.tail\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session is not authorized to perform: logs:FilterLogEvents on resource: arn:aws:logs:af-south-1:861023263505:log-group:/aws/lambda/ubi0300-reader:log-stream: because no identity-based policy allows the logs:FilterLogEvents action\",\"requestParameters\":null,\"responseElements\":null,\"requestID\":\"a59c1aee-1875-40eb-ac42-2749207e5800\",\"eventID\":\"367c16fb-abf4-488b-a52e-468822cbb929\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"logs.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "196e6bb0-610c-48bd-94e6-5d35bd951e9e",
+      "EventName": "CreateFunction20150331",
+      "ReadOnly": "false",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T11:46:24+01:00",
+      "EventSource": "lambda.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [
+        {
+          "ResourceType": "AWS::Lambda::Function",
+          "ResourceName": "ubi0300-reader"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T10:46:24Z\",\"eventSource\":\"lambda.amazonaws.com\",\"eventName\":\"CreateFunction20150331\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,E,b,g cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#lambda.create-function\",\"requestParameters\":{\"functionName\":\"ubi0300-reader\",\"runtime\":\"python3.12\",\"role\":\"arn:aws:iam::861023263505:role/ubi0300-lambda-reader\",\"handler\":\"lambda_function.handler\",\"code\":{},\"timeout\":15,\"publish\":false,\"environment\":{}},\"responseElements\":{\"functionName\":\"ubi0300-reader\",\"functionArn\":\"arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader\",\"runtime\":\"python3.12\",\"role\":\"arn:aws:iam::861023263505:role/ubi0300-lambda-reader\",\"handler\":\"lambda_function.handler\",\"codeSize\":428,\"description\":\"\",\"timeout\":15,\"memorySize\":128,\"lastModified\":\"2026-08-08T10:46:24.001+0000\",\"codeSha256\":\"dVKwHh1pREMuxly+xTHwtybF/d/K38yLySGbgv36Xzc=\",\"version\":\"$LATEST\",\"environment\":{},\"tracingConfig\":{\"mode\":\"PassThrough\"},\"revisionId\":\"1c027876-a8d7-4f6f-a890-b1151089e717\",\"state\":\"Pending\",\"stateReason\":\"The function is being created.\",\"stateReasonCode\":\"Creating\",\"packageType\":\"Zip\",\"architectures\":[\"x86_64\"],\"ephemeralStorage\":{\"size\":512},\"snapStart\":{\"applyOn\":\"None\",\"optimizationStatus\":\"Off\"},\"runtimeVersionConfig\":{\"runtimeVersionArn\":\"arn:aws:lambda:af-south-1::runtime:fb4a5cbb4aeb1909cf946882192e0e708d8756b3a866c3ab89a3cfcfffeca7bc\"},\"loggingConfig\":{\"logFormat\":\"Text\",\"logGroup\":\"/aws/lambda/ubi0300-reader\"}},\"requestID\":\"73a98ca9-3fb4-4fcb-b3fd-9096c82a7ad0\",\"eventID\":\"196e6bb0-610c-48bd-94e6-5d35bd951e9e\",\"readOnly\":false,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"lambda.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "36c0ae4e-b389-4ef7-b537-2d029d91bd76",
+      "EventName": "AssumeRole",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T11:36:46+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T10:36:46Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"AssumeRole\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,g,Z,b cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.assume-role\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session is not authorized to perform: sts:AssumeRole on resource: arn:aws:iam::861023263505:role/ubi0300-entry\",\"requestParameters\":null,\"responseElements\":null,\"requestID\":\"3393a668-faba-4d35-9942-11af98433c7e\",\"eventID\":\"36c0ae4e-b389-4ef7-b537-2d029d91bd76\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "0712695d-058f-4c86-9557-605d0ed6ce3d",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "ASIA4Q6H4LMI74YCV2XY",
+      "EventTime": "2026-08-08T11:34:49+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "enum-session",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"AssumedRole\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\",\"accountId\":\"861023263505\",\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionContext\":{\"sessionIssuer\":{\"type\":\"Role\",\"principalId\":\"AROA4Q6H4LMI6ZTYXQ2FX\",\"arn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"accountId\":\"861023263505\",\"userName\":\"ubi0300-entry\"},\"attributes\":{\"creationDate\":\"2026-08-08T10:33:15Z\",\"mfaAuthenticated\":\"false\"}}},\"eventTime\":\"2026-08-08T10:34:49Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,g,b,E cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4NTI4OTM1NDpSOmlkUGVhZGtT\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"70fbb375-55de-4be4-a103-e6ad225e2500\",\"eventID\":\"0712695d-058f-4c86-9557-605d0ed6ce3d\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "febc329c-f3d0-412b-b1df-fd89aa5b3dba",
+      "EventName": "AssumeRole",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-11T11:39:30+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [
+        {
+          "ResourceType": "AWS::IAM::AccessKey",
+          "ResourceName": "ASIA4Q6H4LMIT6WF2RWQ"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "enum-session"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "AROA4Q6H4LMIV2D2UVFCV:enum-session"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session"
+        },
+        {
+          "ResourceType": "AWS::IAM::Role",
+          "ResourceName": "arn:aws:iam::861023263505:role/ubi0300-entry"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-11T10:39:30Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"AssumeRole\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.187\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,n,E,b cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.assume-role\",\"requestParameters\":{\"roleArn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"roleSessionName\":\"enum-session\",\"durationSeconds\":3600},\"responseElements\":{\"credentials\":{\"accessKeyId\":\"ASIA4Q6H4LMIT6WF2RWQ\",\"sessionToken\":\"IQoJb3JpZ2luX2VjECgaCmFmLXNvdXRoLTEiRjBEAiBse5Ux1v98KqSlxIMFBmAl74ZjCV97hn8v1EztS7tRXAIgSYhX69FRUr2fKAur1veBTdwcq9tpRsh5wYoStmsppDgqogIItP//////////ARAAGgw4NjEwMjMyNjM1MDUiDLDykMKEFYcww50iECr2AfGpVSNHiWeh+Og6WAU8o1tUxfl0mpNlyC3+owAFKgTZzzzN9eR+5ehl1wLTWT09jXe19n5xF44gbMwO4qmd4MKvprIvaDW0zheRW4AcqVL1mcZ1MsLFAaNvmdEclgcsitWVTGa5uxG083HVPzvRS/ZzPBuLBOkHOpGPesWgPTIq4WHhGKk9CIA+O7RWvMwgddXAhiey+J/lzLPDCg0OzpEtJl8+sKSDT3ff9eFuE47DaC/qFOVKZHmD59VsTZcb04O9+C75h4KgdIbU1GMXFeQ27k6e5HU5CB8t8xoG19KOYv/HhwJVhA/bC3SlPcy7u8Q04SFbYTDi9+vTBjqeATEf/uz3TkJm2JtOgfN3F8+FNx54bhPKIJdxUj9R83+0r0u7C1Zox4HBKxkvtjnNO71uBCm9tFh+Xtd+ZN/Vk0CwIfMaW+HibZzuxKNfHf8ONEo1qnFr0716w1JT399arMxT7OTRExt0a1CIim7xblGUAWlm/fQyW4f4ErPtoDfJ0QVcxxwdrSkj6Osb1uUqbfjyqk9FQzTe6v3TDP71\",\"expiration\":\"2026-08-11T11:39:30Z\"},\"assumedRoleUser\":{\"assumedRoleId\":\"AROA4Q6H4LMIV2D2UVFCV:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\"}},\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjQ0NDc3MDQ2NTpSOnRmdWVoSlVU\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"d3ff789d-af56-4acc-92ef-eefc0cd5585b\",\"eventID\":\"febc329c-f3d0-412b-b1df-fd89aa5b3dba\",\"readOnly\":true,\"resources\":[{\"accountId\":\"861023263505\",\"type\":\"AWS::IAM::Role\",\"ARN\":\"arn:aws:iam::861023263505:role/ubi0300-entry\"}],\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "6f88bbb0-767b-45e3-8441-44fb34375475",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-11T11:38:59+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-11T10:38:59Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.187\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,n,b,E cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjQ0NDczOTc0ODpSOk5ndVFhUVVX\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"fd86e7f4-4e90-4065-95fc-05b9397ee8aa\",\"eventID\":\"6f88bbb0-767b-45e3-8441-44fb34375475\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "077f51a5-e398-4e18-816d-2e8515b7926b",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-11T11:10:50+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-11T10:10:50Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.187\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,n,Z,b cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjQ0MzA1MDc3MTpSOjNXSXU5VHRH\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"5e0a0d05-6535-4dbd-af32-ab2ca7958e93\",\"eventID\":\"077f51a5-e398-4e18-816d-2e8515b7926b\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "c649fffe-2242-4ee9-8bdf-4bb131e47627",
+      "EventName": "CreateFunction20150331",
+      "ReadOnly": "false",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T15:52:41+01:00",
+      "EventSource": "lambda.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T14:52:41Z\",\"eventSource\":\"lambda.amazonaws.com\",\"eventName\":\"CreateFunction20150331\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,Z,b,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#lambda.create-function\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:iam::861023263505:user/lab-user is not authorized to perform: lambda:CreateFunction on resource: arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader-retest because no identity-based policy allows the lambda:CreateFunction action\",\"requestParameters\":null,\"responseElements\":null,\"requestID\":\"6c8abd42-a5d6-4270-b570-190166042640\",\"eventID\":\"c649fffe-2242-4ee9-8bdf-4bb131e47627\",\"readOnly\":false,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"lambda.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "688546df-11ba-45fb-8777-57754512a9e1",
+      "EventName": "AssumeRole",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T15:52:39+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [
+        {
+          "ResourceType": "AWS::IAM::AccessKey",
+          "ResourceName": "ASIA4Q6H4LMIYI3RKCHS"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "AROA4Q6H4LMIRNOMNB4OA:remediation-test"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "remediation-test"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "arn:aws:sts::861023263505:assumed-role/ubi0300-entry/remediation-test"
+        },
+        {
+          "ResourceType": "AWS::IAM::Role",
+          "ResourceName": "arn:aws:iam::861023263505:role/ubi0300-entry"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T14:52:39Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"AssumeRole\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,E,b,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.assume-role\",\"requestParameters\":{\"roleArn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"roleSessionName\":\"remediation-test\",\"durationSeconds\":3600},\"responseElements\":{\"credentials\":{\"accessKeyId\":\"ASIA4Q6H4LMIYI3RKCHS\",\"sessionToken\":\"IQoJb3JpZ2luX2VjEOT//////////wEaCmFmLXNvdXRoLTEiSDBGAiEA2fS92xsxe1QA4+kZqNScbcu2yJluXaHWtzTtLqD6gBsCIQDck3GVedLts64aJxKuEy4C9opj5kNozZ8nW+sANCYO8CqdAghwEAAaDDg2MTAyMzI2MzUwNSIMBIl9sQp7qpI7pJW1KvoB4xIG+y+xGDKkBBoWTETF/4uAke6SgXrLkzgBo2GiNN346q3OvOKDxXGDUqyiw0F83lRAHhtoWk5sW4GwqsQt80h/M3bIrnAwFCRaornriM4va5BZ5FXXa8TSMQonsNxWuq6vVnJvLT5BUzwDIGHNFdls5BTbfmwqY8aDYEn63qenzrwRTXZEvarnp3wdg/MBFmtXI3hJzedPYptZED549xgiovy2sl2V7yNmtD/HeDpPG8UxBGeoI2dHlid086cvDKSA6frzy6JPBO2f6Vuvqfaa2tbo/B2pGvRN8hCfKNJoaeDZYLA1UaCrxfH4nfc3ATboPOvzGRaJuzC3hd3TBjqcAXAjSWcBvScbblEUoBxsuH+/flUIE/uDE5xMSAsJLTZbS/1Y46rA8JDGVjd4AZwdz/g1T23hAZ9K8i6rHFRO1vJmyOXs8C/5sdOv1P7ycWDG3AeMcIgdvRXLCQdmXqX/Uz9kov81/645NjGVrwynosa7Ii4sV4qdLJvl+ED7XE05nWXd+A5rCfxyj9KJ6jDJK7a6uO0SXm4DvVkP9g==\",\"expiration\":\"2026-08-08T15:52:39Z\"},\"assumedRoleUser\":{\"assumedRoleId\":\"AROA4Q6H4LMIRNOMNB4OA:remediation-test\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/remediation-test\"}},\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjIwMDc1OTgxMzpSOjRRc3RqTjlX\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"2eb3aede-5ce3-4536-92ca-4dce6ff45bc1\",\"eventID\":\"688546df-11ba-45fb-8777-57754512a9e1\",\"readOnly\":true,\"resources\":[{\"accountId\":\"861023263505\",\"type\":\"AWS::IAM::Role\",\"ARN\":\"arn:aws:iam::861023263505:role/ubi0300-entry\"}],\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "161dade6-226f-4d86-a73c-4c73b2ef035f",
+      "EventName": "AssumeRole",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T14:59:36+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [
+        {
+          "ResourceType": "AWS::IAM::AccessKey",
+          "ResourceName": "ASIA4Q6H4LMIR7W55354"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "enum-session"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "AROA4Q6H4LMIRNOMNB4OA:enum-session"
+        },
+        {
+          "ResourceType": "AWS::IAM::Role",
+          "ResourceName": "arn:aws:iam::861023263505:role/ubi0300-entry"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T13:59:36Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"AssumeRole\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,Z,b,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.assume-role\",\"requestParameters\":{\"roleArn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"roleSessionName\":\"enum-session\",\"durationSeconds\":3600},\"responseElements\":{\"credentials\":{\"accessKeyId\":\"ASIA4Q6H4LMIR7W55354\",\"sessionToken\":\"IQoJb3JpZ2luX2VjEOP//////////wEaCmFmLXNvdXRoLTEiSDBGAiEAuVu1jyT032z42Mpb845B9n6YKJ7f7eimP569loZDgE4CIQDA1bpVCSe5jzVvTrAYutdy0GD9dnBoAyMUf7Ua/PiJiCqZAghvEAAaDDg2MTAyMzI2MzUwNSIMDFznwypSZvahyClVKvYB2Sc29K45huiFmKgJMpuqA0pKatKk7Q3bHip8ICIwMuBLr79DT00XMOUE4zQh2zEMYme5B565IqjesEqA4GzY8VXxuk150Z8l5LZpBxzsIZhjiD4dUC2iufnW5HO/3BOZLt/MbYaip5BWJP0+O5WHBH5zv1X/8iFMkZG6WahY6Q5LddOIg7+KoUU/HeBr1LGteZ4FTqYiUXk/mqT2lbvQQ7UtaPbmAWqHyqsg71xSCvz77vyGGhh3hgZJ38wFgGgwANiqahQiRl4O31kCVFmvzQ+OPzqgqgfxbWIv6s+6cAoWlP6Mv3h5OUgTXerLCs/SLRG6WMs4MMjs3NMGOpwByB9NhPJIsySK1wCDjrQX1uQ1kBN6oi7uzB40ejFu+MHuJ44vtkY535171wXjCWx4Eijme79dgpcan67CKDdZMRNDK56YZd0qyEvRBqI1YqMgHXNPSm1sLksvXbz0LC5fTJVJ2X/dH1sM3zBib0ZoLsIEYqt8hJDYfilrPNcdrHuWN4/wenL+z8s96TIE/EewBSSx+Heqm7dFbVXH\",\"expiration\":\"2026-08-08T14:59:36Z\"},\"assumedRoleUser\":{\"assumedRoleId\":\"AROA4Q6H4LMIRNOMNB4OA:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\"}},\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5NzU3NjI4MzpSOllDWExJdnJM\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"4a3050d4-b9f3-4a7c-a2e9-1377db4e9743\",\"eventID\":\"161dade6-226f-4d86-a73c-4c73b2ef035f\",\"readOnly\":true,\"resources\":[{\"accountId\":\"861023263505\",\"type\":\"AWS::IAM::Role\",\"ARN\":\"arn:aws:iam::861023263505:role/ubi0300-entry\"}],\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "a3022e96-c883-4c6e-8ce9-319fd39ed10e",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T14:57:59+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T13:57:59Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,Z,b,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5NzQ3OTQ5ODpSOkczblRmMkJq\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"2739a31b-e6fd-4c2d-8353-e59e4a6d81fd\",\"eventID\":\"a3022e96-c883-4c6e-8ce9-319fd39ed10e\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "f992dbbe-e393-4713-b631-6bef7cb56101",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T14:21:38+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T13:21:38Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,E,Z,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5NTI5ODgxNDpSOkhtOURGb3Bq\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"8409ab92-cdd0-4fb5-af13-260ef1d79e77\",\"eventID\":\"f992dbbe-e393-4713-b631-6bef7cb56101\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "5d1b1966-38be-4ea0-8893-88750a39c045",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T13:17:28+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T12:17:28Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/Z,b,E,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5MTQ0ODAxNDpSOnF5bERNOW4x\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"d912708f-9fc3-42e8-b69e-95109745cb72\",\"eventID\":\"5d1b1966-38be-4ea0-8893-88750a39c045\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "85f31f61-8712-4b46-a1e3-2c75b8b13c14",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T13:16:04+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T12:16:04Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,n,E,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE5MTM2NDAxNTpSOktCb0VBSjNV\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"1f01a024-15fd-4022-8cfd-39bc954a1310\",\"eventID\":\"85f31f61-8712-4b46-a1e3-2c75b8b13c14\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "d17d0bb8-7991-4a31-aba4-96aec6a6be84",
+      "EventName": "ListBuckets",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T13:15:59+01:00",
+      "EventSource": "s3.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T12:15:59Z\",\"eventSource\":\"s3.amazonaws.com\",\"eventName\":\"ListBuckets\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"[aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/C,b,Z,n,E cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#s3api.list-buckets]\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:iam::861023263505:user/lab-user is not authorized to perform: s3:ListAllMyBuckets because no identity-based policy allows the s3:ListAllMyBuckets action\",\"requestParameters\":{\"Host\":\"s3.af-south-1.amazonaws.com\"},\"responseElements\":null,\"additionalEventData\":{\"SignatureVersion\":\"SigV4\",\"CipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"bytesTransferredIn\":0,\"startTime\":1786191359709,\"AuthenticationMethod\":\"AuthHeader\",\"endTime\":1786191359719,\"x-amz-id-2\":\"LIygB+E2512G/p2Bs3wXiffU6KD8qJDXs2pQlmVx9oHYjd+5u9RkYkjo4G6vjDkk7LoJRcQtdloN7HQC19HW7UtimXc966bU\",\"httpStatusCode\":403,\"bytesTransferredOut\":416},\"requestID\":\"JGXF9BNYD44G0C2H\",\"eventID\":\"d17d0bb8-7991-4a31-aba4-96aec6a6be84\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"s3.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "7e27b317-fc16-442c-b99b-8564fa8af517",
+      "EventName": "AssumeRole",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T12:50:30+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [
+        {
+          "ResourceType": "AWS::IAM::AccessKey",
+          "ResourceName": "ASIA4Q6H4LMITAO53VII"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "remediation-test"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "arn:aws:sts::861023263505:assumed-role/ubi0300-entry/remediation-test"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "AROA4Q6H4LMI6ZTYXQ2FX:remediation-test"
+        },
+        {
+          "ResourceType": "AWS::IAM::Role",
+          "ResourceName": "arn:aws:iam::861023263505:role/ubi0300-entry"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T11:50:30Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"AssumeRole\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,b,n,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.assume-role\",\"requestParameters\":{\"roleArn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"roleSessionName\":\"remediation-test\",\"durationSeconds\":3600},\"responseElements\":{\"credentials\":{\"accessKeyId\":\"ASIA4Q6H4LMITAO53VII\",\"sessionToken\":\"IQoJb3JpZ2luX2VjEOH//////////wEaCmFmLXNvdXRoLTEiRzBFAiEAy8pezAe5GsJHctS5hZMI4SAPcEKS9d4fVpWxk8LNP0MCIGheBmvQ70I+1a5m6eLN0MMkqKeHldQXqrQp2q5BtJcJKp0CCG0QABoMODYxMDIzMjYzNTA1IgwtQ+v6jraTsGVgw94q+gENdpOwFFL49czBkvBq5qLI/2UdyZvJPOOlNH6bTN2aW+EjIiV5dWkWtOYy3HBhDqNx9Rd+VueBO68TaItXmoD0ePWQE8LxHFcBcm5RPaoYCzfVIRCXPq8rEDM6bCqDmOrdFJEY3O1fxrRW0/EUPOs0GzI8zJT3NGPSA1B1j0HMLGHTHZsY1jkNxXv98iI1uwjRbWvsd0goaXyKuqNEy6d82VG2g0QHOi6bX6bQVlNceQoxtnSd46RvjXJsvPineC6gkH2+8nmtSjj7J87Pld6rOZpZAk3DSSjs33U0AjC5QX/EgTyZzVP9bSFQ1lGbJkcuWaMb71aZKkHqMIaw3NMGOp0B2rl+VUbBb+X4M9bMJtjMu61S3+EQ788lUUTU2NWyIBTRDFrUNP++rCLIJa4KC/AEouUYtkWgP8o4NiDBPH8O9dAu8ImwAvY5FSIlqRWFlqjL7edygY4glqiuG2jAIEZBY92s+gzTiKvMewD9MjPRkCuqXG/Lgy2K33POvQXNWpKPkuc4NUGeOUKLH8TllaCw7IFxXrIwtG/Gr8f8GQ==\",\"expiration\":\"2026-08-08T12:50:30Z\"},\"assumedRoleUser\":{\"assumedRoleId\":\"AROA4Q6H4LMI6ZTYXQ2FX:remediation-test\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/remediation-test\"}},\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4OTgzMDU4NDpSOnRDMGZNcTBt\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"c5806563-66d8-42a6-8d55-d114992a6f25\",\"eventID\":\"7e27b317-fc16-442c-b99b-8564fa8af517\",\"readOnly\":true,\"resources\":[{\"accountId\":\"861023263505\",\"type\":\"AWS::IAM::Role\",\"ARN\":\"arn:aws:iam::861023263505:role/ubi0300-entry\"}],\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "c4c09425-50d5-47d3-b594-ba9e7436cebc",
+      "EventName": "AssumeRole",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:33:15+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [
+        {
+          "ResourceType": "AWS::IAM::AccessKey",
+          "ResourceName": "ASIA4Q6H4LMI74YCV2XY"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "enum-session"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "AROA4Q6H4LMI6ZTYXQ2FX:enum-session"
+        },
+        {
+          "ResourceType": "AWS::STS::AssumedRole",
+          "ResourceName": "arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session"
+        },
+        {
+          "ResourceType": "AWS::IAM::Role",
+          "ResourceName": "arn:aws:iam::861023263505:role/ubi0300-entry"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:33:15Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"AssumeRole\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,n,E,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.assume-role\",\"requestParameters\":{\"roleArn\":\"arn:aws:iam::861023263505:role/ubi0300-entry\",\"roleSessionName\":\"enum-session\"},\"responseElements\":{\"credentials\":{\"accessKeyId\":\"ASIA4Q6H4LMI74YCV2XY\",\"sessionToken\":\"IQoJb3JpZ2luX2VjEOD//////////wEaCmFmLXNvdXRoLTEiRzBFAiEA5bDAurSVvhL9+wc2cPy3ox+Gwu5HRimQuYLf3RgLkgoCIHC8d58BVG8+PxJkiDWL2nUXoP7QSICmpjid/fyg4X9xKpkCCGwQABoMODYxMDIzMjYzNTA1IgxxLywcWCPbQyxN9kIq9gH/n3pkzrkqa6EgPm1jNC/iadQbCl6fuPJdcA6+1ShQVvwJi3diCBrwSuPQlGLwHHJ5WsMjuMKS6kN569MhkZA2yaiSyo798rRYxPirMQTv6B72V28semvxlv0sHCxqOnW0/kDXd5Mf9Sy5l8uQuKneYUByP8H/TTK6/+A957FdSrT1pujOQdgrH7Btlga/5hep2y+3SpZbIRze63W5A2DZDkXHMhTbemdK3Ce1LBKsDLuP23EDtZcuIVMorpvCGnStssz1h5NkJptNWcPt2ilyVlJi4gtcabHoIH5a8Fb2CNha0ty3GETMN8T1OADsDma39kJZ1hMw64vc0wY6nQGOoEukzoM79paLDBvYN7doTXyvn2P8PMS3AoHr7Oxr8AdZeQMHHbnsefMQzX6PbOhqAmZz+UeMfGd8et/CKKsfM1EBEnDZTR1ocgAYrlXJbKJv61no0cnMYFWkaWijX0XvY65bhu1ydsCLeDunl5T5c5uuz3biLAGQXa067weL5U2+Gny+Mb2uCs4MvMHsIUjNHclvLIikKzyhLgoo\",\"expiration\":\"2026-08-08T11:33:15Z\"},\"assumedRoleUser\":{\"assumedRoleId\":\"AROA4Q6H4LMI6ZTYXQ2FX:enum-session\",\"arn\":\"arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session\"}},\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4NTE5NTA1MTpSOmh6aWRFTVQx\",\"RequestDetails\":{\"awsServingRegion\":\"af-south-1\",\"endpointType\":\"regional\"}},\"requestID\":\"aa665861-d97c-4b6d-8af5-eea324147a7d\",\"eventID\":\"c4c09425-50d5-47d3-b594-ba9e7436cebc\",\"readOnly\":true,\"resources\":[{\"accountId\":\"861023263505\",\"type\":\"AWS::IAM::Role\",\"ARN\":\"arn:aws:iam::861023263505:role/ubi0300-entry\"}],\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "e0d7e658-673c-4370-8ccf-57863a1f92eb",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:27:11+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:27:11Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/E,b,Z,n cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4NDgzMTQzNzpSOlNTVzVqQ3U5\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"7746f649-0797-442a-9a02-6e2a6931217c\",\"eventID\":\"e0d7e658-673c-4370-8ccf-57863a1f92eb\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    },
+    {
+      "EventId": "c1583131-582f-4ed7-a767-d00d34bbec97",
+      "EventName": "GetTrailStatus",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:23:15+01:00",
+      "EventSource": "cloudtrail.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:23:15Z\",\"eventSource\":\"cloudtrail.amazonaws.com\",\"eventName\":\"GetTrailStatus\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/b,n,E,Z cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#cloudtrail.get-trail-status\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:iam::861023263505:user/lab-user is not authorized to perform: cloudtrail:GetTrailStatus on resource: arn:aws:cloudtrail:af-south-1:861023263505:trail/ubi-stage7-trail because no identity-based policy allows the cloudtrail:GetTrailStatus action\",\"requestParameters\":null,\"responseElements\":null,\"requestID\":\"7ddef08e-8f89-485e-b8b9-ae13f9b87ff1\",\"eventID\":\"c1583131-582f-4ed7-a767-d00d34bbec97\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"cloudtrail.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "3b9ac0e9-d650-45a8-8042-4c2fb29c04b4",
+      "EventName": "CreateBucket",
+      "ReadOnly": "false",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:03:13+01:00",
+      "EventSource": "s3.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [
+        {
+          "ResourceType": "AWS::S3::Bucket",
+          "ResourceName": "netforge-ubi0300-0300b"
+        }
+      ],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:03:13Z\",\"eventSource\":\"s3.amazonaws.com\",\"eventName\":\"CreateBucket\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"[APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/s3#1.80.1 m/n]\",\"errorCode\":\"AccessDenied\",\"errorMessage\":\"User: arn:aws:iam::861023263505:user/lab-user is not authorized to perform: s3:CreateBucket on resource: \\\"arn:aws:s3:::netforge-ubi0300-0300b\\\" because no identity-based policy allows the s3:CreateBucket action\",\"requestParameters\":{\"CreateBucketConfiguration\":{\"LocationConstraint\":\"af-south-1\",\"xmlns\":\"http://s3.amazonaws.com/doc/2006-03-01/\"},\"bucketName\":\"netforge-ubi0300-0300b\",\"Host\":\"netforge-ubi0300-0300b.s3.af-south-1.amazonaws.com\",\"x-amz-acl\":\"private\"},\"responseElements\":null,\"additionalEventData\":{\"SignatureVersion\":\"SigV4\",\"CipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"bytesTransferredIn\":154,\"startTime\":1786183393188,\"AuthenticationMethod\":\"AuthHeader\",\"endTime\":1786183393207,\"x-amz-id-2\":\"qXBrJt1x72fLgK8OtZ/jiY64cDNmDgJw9raoYhebfNcokPJrRroSzuEWn0V/MIDuK8tAwAsXGJfFD84S7v+dJXR53l6Zws2Y\",\"httpStatusCode\":403,\"bytesTransferredOut\":459},\"requestID\":\"6S2ENXWFJRT5X50X\",\"eventID\":\"3b9ac0e9-d650-45a8-8042-4c2fb29c04b4\",\"readOnly\":false,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"netforge-ubi0300-0300b.s3.af-south-1.amazonaws.com\"}}"
+    },
+    {
+      "EventId": "0d611bbd-2b25-40ee-9a30-d34934ecd6a3",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:03:11+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:03:11Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/sts#1.33.20 m/n\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4MzM5MTEyMzpSOnU3eWFNM0Jw\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"b32ffe65-1f75-4a11-aca0-ff919d44fb36\",\"eventID\":\"0d611bbd-2b25-40ee-9a30-d34934ecd6a3\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"secp256r1\"}}"
+    },
+    {
+      "EventId": "a36f649f-2f00-4265-af51-491fd6cd77a9",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:02:03+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:02:03Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/sts#1.33.20 m/n\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4MzMyMzYzNTpSOm1hVnRFaVgw\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"425e66df-af81-4c0a-9c58-8bbdc99a0263\",\"eventID\":\"a36f649f-2f00-4265-af51-491fd6cd77a9\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"secp256r1\"}}"
+    },
+    {
+      "EventId": "e9a6b391-0c09-4065-bb67-2c6dd3c3bebd",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:02:03+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:02:03Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"APN/1.0 HashiCorp/1.0 Terraform/1.15.8 (+https://www.terraform.io) terraform-provider-aws/5.100.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.36.3 ua/2.1 os/linux lang/go#1.23.10 md/GOOS#linux md/GOARCH#amd64 api/sts#1.33.20 m/n\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4MzMyMzUxNTpSOkVZdUEzSUtS\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"0e260854-0a46-4938-a981-c221bc2ce4a0\",\"eventID\":\"e9a6b391-0c09-4065-bb67-2c6dd3c3bebd\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"secp256r1\"}}"
+    },
+    {
+      "EventId": "c70d22f4-d862-49f7-8ca1-b91942c8bb21",
+      "EventName": "GetCallerIdentity",
+      "ReadOnly": "true",
+      "AccessKeyId": "AKIA4Q6H4LMIY6T565GN",
+      "EventTime": "2026-08-08T11:00:42+01:00",
+      "EventSource": "sts.amazonaws.com",
+      "Username": "lab-user",
+      "Resources": [],
+      "CloudTrailEvent": "{\"eventVersion\":\"1.11\",\"userIdentity\":{\"type\":\"IAMUser\",\"principalId\":\"AIDA4Q6H4LMI6V42EQBOS\",\"arn\":\"arn:aws:iam::861023263505:user/lab-user\",\"accountId\":\"861023263505\",\"accessKeyId\":\"AKIA4Q6H4LMIY6T565GN\",\"userName\":\"lab-user\"},\"eventTime\":\"2026-08-08T10:00:42Z\",\"eventSource\":\"sts.amazonaws.com\",\"eventName\":\"GetCallerIdentity\",\"awsRegion\":\"af-south-1\",\"sourceIPAddress\":\"98.97.76.149\",\"userAgent\":\"aws-cli/2.34.56 md/awscrt#1.0.0.dev0 ua/2.1 os/linux#6.18.12+kali-amd64 md/arch#x86_64 lang/python#3.13.12 md/pyimpl#CPython m/n,E,Z,b cfg/retry-mode#standard md/installer#source md/distrib#kali.2026 md/prompt#off md/command#sts.get-caller-identity\",\"requestParameters\":null,\"responseElements\":null,\"additionalEventData\":{\"ExtendedRequestId\":\"MTphZi1zb3V0aC0xOlM6MTc4NjE4MzI0Mjk1MDpSOldnRlU2QWhW\",\"RequestDetails\":{\"endpointType\":\"regional\",\"awsServingRegion\":\"af-south-1\"}},\"requestID\":\"a6c6bce7-bee4-4126-bed9-91e5d640c210\",\"eventID\":\"c70d22f4-d862-49f7-8ca1-b91942c8bb21\",\"readOnly\":true,\"eventType\":\"AwsApiCall\",\"managementEvent\":true,\"recipientAccountId\":\"861023263505\",\"eventCategory\":\"Management\",\"tlsDetails\":{\"tlsVersion\":\"TLSv1.3\",\"cipherSuite\":\"TLS_AES_128_GCM_SHA256\",\"clientProvidedHostHeader\":\"sts.af-south-1.amazonaws.com\",\"keyExchange\":\"X25519MLKEM768\"}}"
+    }
+  ]
+}

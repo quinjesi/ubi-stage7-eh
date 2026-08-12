@@ -1,0 +1,5 @@
+aws_region = "af-south-1"
+range_id = "ubi0300"
+candidate_principal_arn = "arn:aws:iam::861023263505:user/lab-user"
+secret_value = "flag-ubi0300-8f3a21"
+bucket_suffix = "0300c"

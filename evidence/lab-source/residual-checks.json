@@ -1,0 +1,39 @@
+{
+  "roles": [],
+  "functions": [
+    {
+      "FunctionName": "ubi0300-reader",
+      "FunctionArn": "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader",
+      "Runtime": "python3.12",
+      "Role": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+      "Handler": "lambda_function.handler",
+      "CodeSize": 381,
+      "Description": "",
+      "Timeout": 15,
+      "MemorySize": 128,
+      "LastModified": "2026-08-11T10:51:20.501+0000",
+      "CodeSha256": "2Gmfq7nz5NSDPBJ8TpniaxqyY7CXQAac+Y4ar1JtolY=",
+      "Version": "$LATEST",
+      "TracingConfig": {
+        "Mode": "PassThrough"
+      },
+      "RevisionId": "7728731d-ef61-4075-8a6b-cf50d2abc1c1",
+      "PackageType": "Zip",
+      "Architectures": [
+        "x86_64"
+      ],
+      "EphemeralStorage": {
+        "Size": 512
+      },
+      "SnapStart": {
+        "ApplyOn": "None",
+        "OptimizationStatus": "Off"
+      },
+      "LoggingConfig": {
+        "LogFormat": "Text",
+        "LogGroup": "/aws/lambda/ubi0300-reader"
+      }
+    }
+  ],
+  "buckets": []
+}

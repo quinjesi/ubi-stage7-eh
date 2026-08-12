@@ -1,0 +1,295 @@
+[0m[1mdata.aws_caller_identity.current: Reading...[0m[0m
+[0m[1maws_iam_role.lambda_reader: Refreshing state... [id=ubi0300-lambda-reader][0m
+[0m[1maws_iam_role.entry: Refreshing state... [id=ubi0300-entry][0m
+[0m[1maws_s3_bucket.evidence: Refreshing state... [id=netforge-ubi0300-0300c][0m
+[0m[1mdata.aws_caller_identity.current: Read complete after 0s [id=861023263505][0m
+[0m[1maws_iam_role_policy.entry_path: Refreshing state... [id=ubi0300-entry:terraform-20260811103434612400000001][0m
+[0m[1maws_s3_bucket_public_access_block.evidence: Refreshing state... [id=netforge-ubi0300-0300c][0m
+[0m[1maws_s3_object.crown_jewel: Refreshing state... [id=synthetic/crown-jewel.txt][0m
+[0m[1maws_iam_role_policy.lambda_reader: Refreshing state... [id=ubi0300-lambda-reader:terraform-20260811103437009900000002][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [31m-[0m destroy[0m
+
+Terraform will perform the following actions:
+
+[1m  # aws_iam_role.entry[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_iam_role" "entry" {
+      [31m-[0m[0m arn                   = "arn:aws:iam::861023263505:role/ubi0300-entry" [90m-> null[0m[0m
+      [31m-[0m[0m assume_role_policy    = jsonencode(
+            {
+              [31m-[0m[0m Statement = [
+                  [31m-[0m[0m {
+                      [31m-[0m[0m Action    = "sts:AssumeRole"
+                      [31m-[0m[0m Effect    = "Allow"
+                      [31m-[0m[0m Principal = {
+                          [31m-[0m[0m AWS = "arn:aws:iam::861023263505:user/lab-user"
+                        }
+                    },
+                ]
+              [31m-[0m[0m Version   = "2012-10-17"
+            }
+        ) [90m-> null[0m[0m
+      [31m-[0m[0m create_date           = "2026-08-11T10:34:33Z" [90m-> null[0m[0m
+      [31m-[0m[0m force_detach_policies = false [90m-> null[0m[0m
+      [31m-[0m[0m id                    = "ubi0300-entry" [90m-> null[0m[0m
+      [31m-[0m[0m managed_policy_arns   = [] [90m-> null[0m[0m
+      [31m-[0m[0m max_session_duration  = 3600 [90m-> null[0m[0m
+      [31m-[0m[0m name                  = "ubi0300-entry" [90m-> null[0m[0m
+      [31m-[0m[0m path                  = "/" [90m-> null[0m[0m
+      [31m-[0m[0m tags                  = {} [90m-> null[0m[0m
+      [31m-[0m[0m tags_all              = {
+          [31m-[0m[0m "Programme" = "NetForge"
+          [31m-[0m[0m "Range"     = "ubi0300"
+          [31m-[0m[0m "Synthetic" = "true"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m unique_id             = "AROA4Q6H4LMIV2D2UVFCV" [90m-> null[0m[0m
+        [90m# (3 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m inline_policy {
+          [31m-[0m[0m name   = "terraform-20260811103434612400000001" [90m-> null[0m[0m
+          [31m-[0m[0m policy = jsonencode(
+                {
+                  [31m-[0m[0m Statement = [
+                      [31m-[0m[0m {
+                          [31m-[0m[0m Action   = [
+                              [31m-[0m[0m "iam:GetRole",
+                              [31m-[0m[0m "iam:ListRolePolicies",
+                            ]
+                          [31m-[0m[0m Effect   = "Allow"
+                          [31m-[0m[0m Resource = "arn:aws:iam::861023263505:role/ubi0300-lambda-reader"
+                        },
+                      [31m-[0m[0m {
+                          [31m-[0m[0m Action   = [
+                              [31m-[0m[0m "lambda:CreateFunction",
+                              [31m-[0m[0m "lambda:GetFunction",
+                              [31m-[0m[0m "lambda:InvokeFunction",
+                              [31m-[0m[0m "lambda:DeleteFunction",
+                            ]
+                          [31m-[0m[0m Effect   = "Allow"
+                          [31m-[0m[0m Resource = "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-*"
+                        },
+                    ]
+                  [31m-[0m[0m Version   = "2012-10-17"
+                }
+            ) [90m-> null[0m[0m
+        }
+    }
+
+[1m  # aws_iam_role.lambda_reader[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_iam_role" "lambda_reader" {
+      [31m-[0m[0m arn                   = "arn:aws:iam::861023263505:role/ubi0300-lambda-reader" [90m-> null[0m[0m
+      [31m-[0m[0m assume_role_policy    = jsonencode(
+            {
+              [31m-[0m[0m Statement = [
+                  [31m-[0m[0m {
+                      [31m-[0m[0m Action    = "sts:AssumeRole"
+                      [31m-[0m[0m Effect    = "Allow"
+                      [31m-[0m[0m Principal = {
+                          [31m-[0m[0m Service = "lambda.amazonaws.com"
+                        }
+                    },
+                ]
+              [31m-[0m[0m Version   = "2012-10-17"
+            }
+        ) [90m-> null[0m[0m
+      [31m-[0m[0m create_date           = "2026-08-11T10:34:33Z" [90m-> null[0m[0m
+      [31m-[0m[0m force_detach_policies = false [90m-> null[0m[0m
+      [31m-[0m[0m id                    = "ubi0300-lambda-reader" [90m-> null[0m[0m
+      [31m-[0m[0m managed_policy_arns   = [] [90m-> null[0m[0m
+      [31m-[0m[0m max_session_duration  = 3600 [90m-> null[0m[0m
+      [31m-[0m[0m name                  = "ubi0300-lambda-reader" [90m-> null[0m[0m
+      [31m-[0m[0m path                  = "/" [90m-> null[0m[0m
+      [31m-[0m[0m tags                  = {} [90m-> null[0m[0m
+      [31m-[0m[0m tags_all              = {
+          [31m-[0m[0m "Programme" = "NetForge"
+          [31m-[0m[0m "Range"     = "ubi0300"
+          [31m-[0m[0m "Synthetic" = "true"
+        } [90m-> null[0m[0m
+      [31m-[0m[0m unique_id             = "AROA4Q6H4LMITVJB7PK2V" [90m-> null[0m[0m
+        [90m# (3 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m inline_policy {
+          [31m-[0m[0m name   = "terraform-20260811103437009900000002" [90m-> null[0m[0m
+          [31m-[0m[0m policy = jsonencode(
+                {
+                  [31m-[0m[0m Statement = [
+                      [31m-[0m[0m {
+                          [31m-[0m[0m Action   = [
+                              [31m-[0m[0m "s3:GetObject",
+                            ]
+                          [31m-[0m[0m Effect   = "Allow"
+                          [31m-[0m[0m Resource = "arn:aws:s3:::netforge-ubi0300-0300c/synthetic/crown-jewel.txt"
+                        },
+                    ]
+                  [31m-[0m[0m Version   = "2012-10-17"
+                }
+            ) [90m-> null[0m[0m
+        }
+    }
+
+[1m  # aws_iam_role_policy.entry_path[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_iam_role_policy" "entry_path" {
+      [31m-[0m[0m id          = "ubi0300-entry:terraform-20260811103434612400000001" [90m-> null[0m[0m
+      [31m-[0m[0m name        = "terraform-20260811103434612400000001" [90m-> null[0m[0m
+      [31m-[0m[0m name_prefix = "terraform-" [90m-> null[0m[0m
+      [31m-[0m[0m policy      = jsonencode(
+            {
+              [31m-[0m[0m Statement = [
+                  [31m-[0m[0m {
+                      [31m-[0m[0m Action   = [
+                          [31m-[0m[0m "iam:GetRole",
+                          [31m-[0m[0m "iam:ListRolePolicies",
+                        ]
+                      [31m-[0m[0m Effect   = "Allow"
+                      [31m-[0m[0m Resource = "arn:aws:iam::861023263505:role/ubi0300-lambda-reader"
+                    },
+                  [31m-[0m[0m {
+                      [31m-[0m[0m Action   = [
+                          [31m-[0m[0m "lambda:CreateFunction",
+                          [31m-[0m[0m "lambda:GetFunction",
+                          [31m-[0m[0m "lambda:InvokeFunction",
+                          [31m-[0m[0m "lambda:DeleteFunction",
+                        ]
+                      [31m-[0m[0m Effect   = "Allow"
+                      [31m-[0m[0m Resource = "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-*"
+                    },
+                ]
+              [31m-[0m[0m Version   = "2012-10-17"
+            }
+        ) [90m-> null[0m[0m
+      [31m-[0m[0m role        = "ubi0300-entry" [90m-> null[0m[0m
+    }
+
+[1m  # aws_iam_role_policy.lambda_reader[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_iam_role_policy" "lambda_reader" {
+      [31m-[0m[0m id          = "ubi0300-lambda-reader:terraform-20260811103437009900000002" [90m-> null[0m[0m
+      [31m-[0m[0m name        = "terraform-20260811103437009900000002" [90m-> null[0m[0m
+      [31m-[0m[0m name_prefix = "terraform-" [90m-> null[0m[0m
+      [31m-[0m[0m policy      = jsonencode(
+            {
+              [31m-[0m[0m Statement = [
+                  [31m-[0m[0m {
+                      [31m-[0m[0m Action   = [
+                          [31m-[0m[0m "s3:GetObject",
+                        ]
+                      [31m-[0m[0m Effect   = "Allow"
+                      [31m-[0m[0m Resource = "arn:aws:s3:::netforge-ubi0300-0300c/synthetic/crown-jewel.txt"
+                    },
+                ]
+              [31m-[0m[0m Version   = "2012-10-17"
+            }
+        ) [90m-> null[0m[0m
+      [31m-[0m[0m role        = "ubi0300-lambda-reader" [90m-> null[0m[0m
+    }
+
+[1m  # aws_s3_bucket.evidence[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_s3_bucket" "evidence" {
+      [31m-[0m[0m arn                         = "arn:aws:s3:::netforge-ubi0300-0300c" [90m-> null[0m[0m
+      [31m-[0m[0m bucket                      = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m bucket_domain_name          = "netforge-ubi0300-0300c.s3.amazonaws.com" [90m-> null[0m[0m
+      [31m-[0m[0m bucket_regional_domain_name = "netforge-ubi0300-0300c.s3.af-south-1.amazonaws.com" [90m-> null[0m[0m
+      [31m-[0m[0m force_destroy               = true [90m-> null[0m[0m
+      [31m-[0m[0m hosted_zone_id              = "Z83WF9RJE8B12" [90m-> null[0m[0m
+      [31m-[0m[0m id                          = "netforge-ubi0300-0300c" [90m-> null[0m[0m
+      [31m-[0m[0m object_lock_enabled         = false [90m-> null[0m[0m
+      [31m-[0m[0m region                      = "af-south-1" [90m-> null[0m[0m
+      [31m-[0m[0m request_payer               = "BucketOwner" [90m-> null[0m[0m
+      [31m-[0m[0m tags                        = {} [90m-> null[0m[0m
+      [31m-[0m[0m tags_all                    = {
+          [31m-[0m[0m "Programme" = "NetForge"
+          [31m-[0m[0m "Range"     = "ubi0300"
+          [31m-[0m[0m "Synthetic" = "true"
+        } [90m-> null[0m[0m
+        [90m# (3 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m grant {
+          [31m-[0m[0m id          = "6da5cd0c9d374fa44eaf75c587753a872ba00303336ee0756dee1c70a960f7e1" [90m-> null[0m[0m
+          [31m-[0m[0m permissions = [
+              [31m-[0m[0m "FULL_CONTROL",
+            ] [90m-> null[0m[0m
+          [31m-[0m[0m type        = "CanonicalUser" [90m-> null[0m[0m
+            [90m# (1 unchanged attribute hidden)[0m[0m
+        }
+
+      [31m-[0m[0m server_side_encryption_configuration {
+          [31m-[0m[0m rule {
+              [31m-[0m[0m bucket_key_enabled = false [90m-> null[0m[0m
+
+              [31m-[0m[0m apply_server_side_encryption_by_default {
+                  [31m-[0m[0m sse_algorithm     = "AES256" [90m-> null[0m[0m
+                    [90m# (1 unchanged attribute hidden)[0m[0m
+                }
+            }
+        }
+
+      [31m-[0m[0m versioning {
+          [31m-[0m[0m enabled    = false [90m-> null[0m[0m
+          [31m-[0m[0m mfa_delete = false [90m-> null[0m[0m
+        }
+    }
+
+[1m  # aws_s3_bucket_public_access_block.evidence[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_s3_bucket_public_access_block" "evidence" {
+      [31m-[0m[0m block_public_acls       = true [90m-> null[0m[0m
+      [31m-[0m[0m block_public_policy     = true [90m-> null[0m[0m
+      [31m-[0m[0m bucket                  = "netforge-ubi0300-0300c" [90m-> null[0m[0m
+      [31m-[0m[0m id                      = "netforge-ubi0300-0300c" [90m-> null[0m[0m
+      [31m-[0m[0m ignore_public_acls      = true [90m-> null[0m[0m
+      [31m-[0m[0m restrict_public_buckets = true [90m-> null[0m[0m
+    }
+
+[1m  # aws_s3_object.crown_jewel[0m will be [1m[31mdestroyed[0m
+[0m  [31m-[0m[0m resource "aws_s3_object" "crown_jewel" {
+      [31m-[0m[0m arn                           = "arn:aws:s3:::netforge-ubi0300-0300c/synthetic/crown-jewel.txt" [90m-> null[0m[0m
+      [31m-[0m[0m bucket                        = "netforge-ubi0300-0300c" [90m-> null[0m[0m
+      [31m-[0m[0m bucket_key_enabled            = false [90m-> null[0m[0m
+      [31m-[0m[0m content                       = (sensitive value) [90m-> null[0m[0m
+      [31m-[0m[0m content_type                  = "application/octet-stream" [90m-> null[0m[0m
+      [31m-[0m[0m etag                          = "066d449323ceb939de5803964a107d9a" [90m-> null[0m[0m
+      [31m-[0m[0m force_destroy                 = false [90m-> null[0m[0m
+      [31m-[0m[0m id                            = "synthetic/crown-jewel.txt" [90m-> null[0m[0m
+      [31m-[0m[0m key                           = "synthetic/crown-jewel.txt" [90m-> null[0m[0m
+      [31m-[0m[0m metadata                      = {} [90m-> null[0m[0m
+      [31m-[0m[0m server_side_encryption        = "AES256" [90m-> null[0m[0m
+      [31m-[0m[0m storage_class                 = "STANDARD" [90m-> null[0m[0m
+      [31m-[0m[0m tags                          = {} [90m-> null[0m[0m
+      [31m-[0m[0m tags_all                      = {
+          [31m-[0m[0m "Programme" = "NetForge"
+          [31m-[0m[0m "Range"     = "ubi0300"
+          [31m-[0m[0m "Synthetic" = "true"
+        } [90m-> null[0m[0m
+        [90m# (14 unchanged attributes hidden)[0m[0m
+    }
+
+[1mPlan:[0m [0m0 to add, 0 to change, 7 to destroy.
+
+Changes to Outputs:
+  [31m-[0m[0m bucket_name    = (sensitive value) [90m-> null[0m[0m
+  [31m-[0m[0m entry_role_arn = "arn:aws:iam::861023263505:role/ubi0300-entry" [90m-> null[0m[0m
+  [31m-[0m[0m execution_role = (sensitive value) [90m-> null[0m[0m
+  [31m-[0m[0m range_prefix   = "ubi0300" [90m-> null[0m[0m
+  [31m-[0m[0m region         = "af-south-1" [90m-> null[0m[0m
+[0m[1m
+Do you really want to destroy all resources?[0m
+  Terraform will destroy all your managed infrastructure, as shown above.
+  There is no undo. Only 'yes' will be accepted to confirm.
+
+  [1mEnter a value:[0m [0m
+[0m[1maws_iam_role_policy.entry_path: Destroying... [id=ubi0300-entry:terraform-20260811103434612400000001][0m[0m
+[0m[1maws_iam_role_policy.lambda_reader: Destroying... [id=ubi0300-lambda-reader:terraform-20260811103437009900000002][0m[0m
+[0m[1maws_s3_bucket_public_access_block.evidence: Destroying... [id=netforge-ubi0300-0300c][0m[0m
+[0m[1maws_iam_role_policy.entry_path: Destruction complete after 1s[0m
+[0m[1maws_iam_role_policy.lambda_reader: Destruction complete after 1s[0m
+[0m[1maws_s3_bucket_public_access_block.evidence: Destruction complete after 1s[0m
+[0m[1maws_s3_object.crown_jewel: Destroying... [id=synthetic/crown-jewel.txt][0m[0m
+[0m[1maws_iam_role.entry: Destroying... [id=ubi0300-entry][0m[0m
+[0m[1maws_iam_role.lambda_reader: Destroying... [id=ubi0300-lambda-reader][0m[0m
+[0m[1maws_s3_object.crown_jewel: Destruction complete after 1s[0m
+[0m[1maws_s3_bucket.evidence: Destroying... [id=netforge-ubi0300-0300c][0m[0m
+[0m[1maws_iam_role.entry: Destruction complete after 1s[0m
+[0m[1maws_iam_role.lambda_reader: Destruction complete after 1s[0m
+[0m[1maws_s3_bucket.evidence: Destruction complete after 0s[0m
+[0m[1m[32m
+Destroy complete! Resources: 7 destroyed.[0m

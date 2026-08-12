@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "tests": [
+    { "id": "EMPTY-INPUT", "expected": "denied" },
+    { "id": "UNKNOWN-FIELD-ONLY", "some_unrelated_field": "value", "expected": "denied" },
+    { "id": "BAD-DECISION-VALUE", "identity_policy": "maybe", "expected": "denied" },
+    { "id": "BAD-CONDITION-TYPE", "identity_policy": "allow", "condition": "not-a-bool", "expected": "denied" },
+    { "id": "PASSROLE-MISSING-TARGET", "passrole": true, "expected": "denied" }
+  ]
+}

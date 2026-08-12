@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="attack-tests" tests="1" failures="0" errors="0">
+
+  <testcase name="PassRole_escalation_blocked_post_remediation" classname="entry_role_post_remediation">
+    <system-out>
+Command: aws lambda create-function --function-name ubi0300-reader-retest --runtime python3.12 --role arn:aws:iam::861023263505:role/ubi0300-lambda-reader --handler lambda_function.handler --zip-file fileb://function.zip --timeout 15
+Identity: arn:aws:sts::861023263505:assumed-role/ubi0300-entry/remediation-test
+Evidence file: attack-test-negative.txt
+Result: AccessDeniedException -- "not authorized to perform: iam:PassRole on resource: arn:aws:iam::861023263505:role/ubi0300-lambda-reader because no identity-based policy allows the iam:PassRole action"
+Proves: the previously successful escalation edge (entry assumes role, passes lambda_reader to a new Lambda function, reads the crown-jewel secret) is fully closed after remediation. The exact same command that succeeded pre-remediation (see attack-path.json, CreateFunction20150331 event) now fails specifically on iam:PassRole.
+Does not prove: that no other escalation path exists in the range -- only that this specific, previously-validated edge is closed.
+Confidence: high -- denial is on the exact removed permission (iam:PassRole), not a different or unrelated error, confirming the remediation diff (removal of iam:PassRole from entry_path policy) is the direct cause.
+Result: PASS (attack correctly denied)
+    </system-out>
+  </testcase>
+
+</testsuite>

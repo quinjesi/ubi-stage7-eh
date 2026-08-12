@@ -1,0 +1,22 @@
+PASS  IDENTITY-ALLOW           expected='allowed'  got='allowed'
+        - every applicable layer allowed it (identity_policy, boundary, resource_policy, trust)
+PASS  IDENTITY-DENY            expected='denied'   got='denied'
+        - explicit deny at layer 'identity_policy'
+PASS  BOUNDARY-DENY            expected='denied'   got='denied'
+        - explicit deny at layer 'boundary'
+PASS  RESOURCE-DENY            expected='denied'   got='denied'
+        - explicit deny at layer 'resource_policy'
+PASS  TRUST-DENY               expected='denied'   got='denied'
+        - explicit deny at layer 'trust'
+PASS  CONDITION-MISMATCH       expected='denied'   got='denied'
+        - condition key present but did not match request context
+PASS  PASSROLE-SERVICE         expected='allowed'  got='allowed'
+        - PassRole target trust matched 'lambda.amazonaws.com'
+PASS  PASSROLE-WRONG-SERVICE   expected='denied'   got='denied'
+        - PassRole target trust mismatch: role trusts 'lambda.amazonaws.com', role was passed to 'ec2.amazonaws.com'
+PASS  PATCH-BUSINESS           expected='allowed'  got='allowed'
+        - post-remediation: unrelated action was not touched by the remediation diff
+PASS  PATCH-ATTACK             expected='denied'   got='denied'
+        - post-remediation: PassRole to the secret runtime role was removed from the entry policy
+
+10/10 test cases passed

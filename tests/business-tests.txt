@@ -1,0 +1,70 @@
+=== create function ===
+aws lambda create-function \
+--function-name ubi0300-reader-retest2 \
+--runtime python3.12 \
+--handler lambda_function.handler \
+--zip-file fileb://function.zip \
+--timeout 15 2>&1 | tee business-test-positive.txt
+
+aws: [ERROR]: An error occurred (ParamValidation): the following arguments are required: --role
+
+usage: aws [options] <command> <subcommand> [<subcommand> ...] [parameters]
+To see help text, you can run:
+
+  aws help
+  aws <command> help
+  aws <command> <subcommand> help
+
+
+
+
+  === get-role ===
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "ubi0300-lambda-reader",
+        "RoleId": "AROA4Q6H4LMITVJB7PK2V",
+        "Arn": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+        "CreateDate": "2026-08-11T10:34:33+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "lambda.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "Tags": [
+            {
+                "Key": "Range",
+                "Value": "ubi0300"
+            },
+            {
+                "Key": "Synthetic",
+                "Value": "true"
+            },
+            {
+                "Key": "Programme",
+                "Value": "NetForge"
+            }
+        ],
+        "RoleLastUsed": {
+            "LastUsedDate": "2026-08-11T10:52:13+00:00",
+            "Region": "af-south-1"
+        }
+    }
+}
+
+=== list-role-policies ===
+{
+    "PolicyNames": [
+        "terraform-20260811103437009900000002"
+    ]
+}
+  
+

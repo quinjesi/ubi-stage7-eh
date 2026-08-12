@@ -1,0 +1,81 @@
+=== enum-effective-permissions.txt ===
+{
+    "EvaluationResults": [
+        {
+            "EvalActionName": "iam:PassRole",
+            "EvalResourceName": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+            "EvalDecision": "allowed",
+            "MatchedStatements": [
+                {
+                    "SourcePolicyId": "role_ubi0300-entry_terraform-20260811103434612400000001",
+                    "SourcePolicyType": "IAM Policy",
+                    "StartPosition": {
+                        "Line": 1,
+                        "Column": 38
+                    },
+                    "EndPosition": {
+                        "Line": 1,
+                        "Column": 185
+                    }
+                }
+            ],
+            "MissingContextValues": [],
+            "EvalDecisionDetails": {},
+            "ResourceSpecificResults": [
+                {
+                    "EvalResourceName": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+                    "EvalResourceDecision": "allowed",
+                    "MatchedStatements": [
+                        {
+                            "SourcePolicyId": "role_ubi0300-entry_terraform-20260811103434612400000001",
+                            "SourcePolicyType": "IAM Policy",
+                            "StartPosition": {
+                                "Line": 1,
+                                "Column": 38
+                            },
+                            "EndPosition": {
+                                "Line": 1,
+                                "Column": 185
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "EvalActionName": "lambda:CreateFunction",
+            "EvalResourceName": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+            "EvalDecision": "implicitDeny",
+            "MatchedStatements": [],
+            "MissingContextValues": [],
+            "EvalDecisionDetails": {},
+            "ResourceSpecificResults": [
+                {
+                    "EvalResourceName": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+                    "EvalResourceDecision": "implicitDeny"
+                }
+            ]
+        },
+        {
+            "EvalActionName": "s3:GetObject",
+            "EvalResourceName": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+            "EvalDecision": "implicitDeny",
+            "MatchedStatements": [],
+            "MissingContextValues": [],
+            "EvalDecisionDetails": {},
+            "ResourceSpecificResults": [
+                {
+                    "EvalResourceName": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+                    "EvalResourceDecision": "implicitDeny"
+                }
+            ]
+        }
+    ]
+}
+
+=== enum-assumed-identity.txt ===
+{
+    "UserId": "AROA4Q6H4LMIV2D2UVFCV:enum-session",
+    "Account": "861023263505",
+    "Arn": "arn:aws:sts::861023263505:assumed-role/ubi0300-entry/enum-session"
+}

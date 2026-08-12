@@ -1,0 +1,125 @@
+=== destroy-timestamp.txt ===
+Tue 11 Aug 11:42:31 UTC 2026
+
+=== residual-bucket-empty.txt ===
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1025Z_CqnGPlmXdzRdTcPb.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1055Z_vgUx8HKhbONrkNNx.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1035Z_gKa5bIaPi8fRGp0G.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1035Z_kk6GRzbMXCOkjKdf.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1120Z_BThutqvKMxkYhk7a.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1110Z_01glEhbSnUOgZzuA.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1030Z_0Mx4YRu9zD1uAAMM.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1055Z_tAPYR7DD3HzT2A5t.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1040Z_ziihwMqm9Bu45W6o.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1045Z_kAxgqgrCmIGolwHU.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1120Z_etuzm5eJlpK3U4nq.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1120Z_iJJcJakC7wnjfMPQ.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1145Z_2pG8beTmLkVwxoMN.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1055Z_aJy43yqBUJqd2EB3.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1145Z_5w5GNtdncHcCt6AQ.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1150Z_MTtHiM8FjPmB452r.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1035Z_aq66lDVO4OsFLt3J.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1035Z_AkBmRFgc0Bw1QcbE.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1040Z_jsGW4Tu9vRZCsySS.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1155Z_GYehbHHLLkbczzuy.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1125Z_2pxIl3stZAgtTbiD.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1125Z_PqETIwIySmvABo4K.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1050Z_ICdZHYsfV2bUJomd.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1125Z_CDGA0fHMwTgzZfxo.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1135Z_XtIzYLvmbZixooVZ.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1145Z_v1SKXXHZImX5FsMz.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1145Z_H4dXKJe5AKnX0D0f.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1145Z_QhluzhKopIuRaqrV.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1150Z_i9BJJcH2RINV5MNN.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/us-east-1/2026/08/11/861023263505_CloudTrail_us-east-1_20260811T1150Z_powh7SEO3f2FAlLw.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1130Z_Q2QEChHCnbhm0G6r.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1125Z_GDzbByJeta7vo2W2.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1140Z_oT67tEqsjwl2VLCG.json.gz
+delete: s3://ubi-cloudtrail-logs-0300/AWSLogs/861023263505/CloudTrail/af-south-1/2026/08/11/861023263505_CloudTrail_af-south-1_20260811T1130Z_chfp03UTauxZI1Wm.json.gz
+
+
+=== residual-cloudformation.json ===
+[]
+
+=== residual-ec2.json ===
+[]
+
+=== residual-manual-lambda-check.txt ===
+{
+    "Configuration": {
+        "FunctionName": "ubi0300-reader",
+        "FunctionArn": "arn:aws:lambda:af-south-1:861023263505:function:ubi0300-reader",
+        "Runtime": "python3.12",
+        "Role": "arn:aws:iam::861023263505:role/ubi0300-lambda-reader",
+        "Handler": "lambda_function.handler",
+        "CodeSize": 381,
+        "Description": "",
+        "Timeout": 15,
+        "MemorySize": 128,
+        "LastModified": "2026-08-11T10:51:20.501+0000",
+        "CodeSha256": "2Gmfq7nz5NSDPBJ8TpniaxqyY7CXQAac+Y4ar1JtolY=",
+        "Version": "$LATEST",
+        "TracingConfig": {
+            "Mode": "PassThrough"
+        },
+        "RevisionId": "7728731d-ef61-4075-8a6b-cf50d2abc1c1",
+        "State": "Active",
+        "LastUpdateStatus": "Successful",
+        "PackageType": "Zip",
+        "Architectures": [
+            "x86_64"
+        ],
+        "EphemeralStorage": {
+            "Size": 512
+        },
+        "SnapStart": {
+            "ApplyOn": "None",
+            "OptimizationStatus": "Off"
+        },
+        "RuntimeVersionConfig": {
+            "RuntimeVersionArn": "arn:aws:lambda:af-south-1::runtime:fb4a5cbb4aeb1909cf946882192e0e708d8756b3a866c3ab89a3cfcfffeca7bc"
+        },
+        "LoggingConfig": {
+            "LogFormat": "Text",
+            "LogGroup": "/aws/lambda/ubi0300-reader"
+        }
+    },
+    "Code": {
+        "RepositoryType": "S3",
+        "Location": "https://prod-cpt-c0-h5e2y-tasks.s3.af-south-1.amazonaws.com/snapshots/861023263505/ubi0300-reader-61e17c8e-a2d1-488f-970a-f6e715350a43?versionId=qZYkIzInOCIw_qbZcOClfKZGaetcB5ko&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECcaCmFmLXNvdXRoLTEiRzBFAiA8FsSPLLQ4wuk3B0uxtX1uN%2FybUsDYqj5B%2BCSdqXB6pAIhAMX%2BbTASYMQLLt8CnjuT1ifQHj4ZqyEKhKfE4hKjj6lqKpQCCLP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNTc0MjEzODA1NjIwIgyGs97RQTP0ijQHypAq6AF3J2qCZiUGhWXlWuAsvnlL0xBSE8hS8qBgjnu36hqzHBOKjDl%2FiT0R6tnFn8lZMaHd0dkWbPSnjDxy01PtkMaBFP7cTjg%2F3P1TJvoL7vWqW4uNDtWFCombvhgW4KL%2B99jmhUEgCgpRUfABx4PQMH1W1nPWnCuQ9ffld5ena3DUmJxdWDvrNMzWrSwhlH6DSBF01HFVGL8DkQ5zgUUb9Can5ju9GuTkFiE%2FvC1UeB4L1%2ByomDEawf1kapJHCRR4Er%2BiI5OiNMDzVoz3Pb%2Fw86wBLPSEcn2pZ1gM28GitrEavvVcGNEscUFIMMni69MGOo0BYLyRc%2Fb2Al1%2B7YOqnI2OUZnKXDUs1AqAPIWBlv5V5Cx884bndcTOt9EPq5wAih6xrLCCClgX220E6jLaqEJiVVEFqZxcs0AER0Cy8qCZD42GIhePRE50XGEsFZPzD7rmt%2B4dkIRDdPL5%2BHzjbMDE0B3eykwRxnjGceKEqbNZaMt0H2C42WUwflJXmY%2FI&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260811T114802Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=ASIAYLMOPKY2MT5H4QJB%2F20260811%2Faf-south-1%2Fs3%2Faws4_request&X-Amz-Signature=892b25504686ce5524ad98ef111d04aa922fc7be4dca297d6bf3515056f006c5"
+    }
+}
+
+=== residual-manual-lambda-delete.txt ===
+{
+    "StatusCode": 204
+}
+
+=== residual-secretsmanager.json ===
+[]
+
+=== residual-terraform-state.txt ===
+The state file is empty. No resources are represented.
+
+
+=== final-buckets-check.txt ===
+[
+    "ubi-cloudtrail-logs-0300"
+]
+
+=== final-buckets-check-v2.txt ===
+[]
+
+=== final-trails-check.txt ===
+{
+    "trailList": []
+}
+
+=== final-trails-check.txt ===
+{
+    "trailList": []
+}
+
+=== final-buckets-check-v2.txt ===
+[]

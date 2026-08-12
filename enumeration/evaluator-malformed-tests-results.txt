@@ -1,0 +1,12 @@
+PASS  EMPTY-INPUT              expected='denied'   got='denied'
+        - no applicable policy layers found in input
+PASS  UNKNOWN-FIELD-ONLY       expected='denied'   got='denied'
+        - no applicable policy layers found in input
+PASS  BAD-DECISION-VALUE       expected='denied'   got='denied'
+        - malformed value for 'identity_policy': 'maybe'
+PASS  BAD-CONDITION-TYPE       expected='denied'   got='denied'
+        - malformed condition value: 'not-a-bool'
+PASS  PASSROLE-MISSING-TARGET  expected='denied'   got='denied'
+        - PassRole target trust mismatch: role trusts 'lambda.amazonaws.com', role was passed to 'None'
+
+5/5 test cases passed

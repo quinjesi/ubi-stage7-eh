@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "project_id": "EH-A3",
+  "variant": "V6",
+  "candidate_binding": "UBI-2026-0300",
+  "assigned_pack": {
+    "file_name": "ethical-hacking-stage-7-shared-b1.tar.gz",
+    "sha256": "910eb0279259ce53763ba99987f3646e689cd43363abba8b71292fd0c8f4b5a7",
+    "manifest_signature": "83227da6b24c76f4d175e4c93390e739b1cf283aca74ff4a5d48b7401facc1cf",
+    "verified_before_use": true
+  },
+  
+  "commit": "",
+  "supported_environment": {
+    "os": "Kali GNU/Linux Rolling",
+    "cpu": "4",
+    "memory_gb": "5",
+    "tool_versions": {
+      "python": "3.13.12",
+      "terraform": "1.15.8",
+      "awscli": "2.34.56",
+      "jq": "1.8.1"
+    }
+  },
+  "commands": {
+    "provision": "AWS_PROFILE=deployer terraform init  && AWS_PROFILE=deployer terraform plan -out=tfplan  && AWS_PROFILE=deployer terraform apply tfplan",
+    "build": "zip function.zip lambda_function.py",
+    "test": "aws sts assume-role --role-arn arn:aws:iam::861023263505:role/ubi0300-entry --role-session-name enum-session --duration-seconds 3600 && export AWS_ACCESS_KEY_ID=... && export AWS_SECRET_ACCESS_KEY=... && export AWS_SESSION_TOKEN=... && aws lambda create-function --function-name ubi0300-reader --runtime python3.12 --role arn:aws:iam::861023263505:role/ubi0300-lambda-reader --handler lambda_function.handler --zip-file fileb://function.zip --timeout 15 && aws lambda invoke --function-name ubi0300-reader --payload '{}' --cli-binary-format raw-in-base64-out out.json",
+    "clean": "AWS_PROFILE=deployer terraform destroy -auto-approve && AWS_PROFILE=deployer aws cloudtrail stop-logging --name ubi-stage7-trail && AWS_PROFILE=deployer aws cloudtrail delete-trail --name ubi-stage7-trail && AWS_PROFILE=deployer aws s3 rm s3://ubi-cloudtrail-logs-0300 --recursive && AWS_PROFILE=deployer aws s3api delete-bucket --bucket ubi-cloudtrail-logs-0300 --region af-south-1"
+  },
+  "results": {
+    "public_tests": {
+      "passed": 10,
+      "failed": 0,
+      "report": "evaluator-public-tests-results.txt"
+    },
+    "malformed_tests": {
+      "passed": 5,
+      "failed": 0,
+      "report": "evaluator-malformed-tests-results.txt"
+    },
+    "runtime_seconds": "0.20",
+    "peak_memory_mb": "12.22",
+    "output_hashes": {
+      "out.json": "ed97d2f9ff80f4fc00585182820add5ec101827cc3ecce5665aa17d378682026",
+    }
+  },
+  "inputs": [
+    "terraform.tfvars",
+    "lambda_function.py"
+  ],
+  "outputs": [
+    "out.json"
+  ],
+  "manual_preconditions": [
+    "IAM users (deployer, lab-user) configured",
+    "Lab account 861023263505 with MFA on root",
+    "Budgets and alerts set (USD 3/4)"
+  ],
+  "known_limitations": [
+    "CloudTrail data events for s3:GetObject and lambda:Invoke did not appear despite correct event selectors; the missing data event is compensated by the Lambda response (out.json) which contains the secret value."
+  ]
+}

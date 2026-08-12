@@ -1,0 +1,31 @@
+{
+  "range_id": "ubi0300",
+  "starting_principal": "arn:aws:iam::861023263505:user/lab-user",
+  "target_secret": "flag-ubi0300-8f3a21",
+  "edges": [
+    {
+      "step": 1,
+      "source": "lab-user → sts:AssumeRole → entry role (trust policy)",
+      "cloudtrail_event_id": "febc329c-f3d0-412b-b1df-fd89aa5b3dba",
+      "timestamp": "10:39:30"
+    },
+    {
+      "step": 2,
+      "source": "entry → iam:PassRole + lambda:CreateFunction → creates ubi0300-reader",
+      "cloudtrail_event_id": "781b53bb-233a-496d-a51f-d971d7e53292",
+      "timestamp": "10:51:20"
+    },
+    {
+      "step": 3,
+      "source": "Lambda service → AssumeRole → lambda_reader (execution role setup at creation)",
+      "cloudtrail_event_id": "c36255b8-3e9c-388d-a415-1708d1866fcd",
+      "timestamp": "10:51:20"
+    },
+    {
+      "step": 4,
+      "source": "Lambda service → AssumeRole → lambda_reader (session ubi0300-reader, invocation-triggered)",
+      "cloudtrail_event_id": "2675d76f-535a-3271-96d5-cf3fcba8bd90",
+      "timestamp": "10:52:05"
+    }
+  ]
+}

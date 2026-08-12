@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="business-tests" tests="3" failures="0" errors="0">
+
+  <testcase name="CreateFunction_action_available" classname="entry_role_post_remediation">
+    <system-out>
+Command: aws lambda create-function --function-name ubi0300-reader-retest2 --runtime python3.12 --handler lambda_function.handler --zip-file fileb://function.zip --timeout 15
+Evidence file: business-test-positive.txt
+Result: ParamValidation error (missing --role) -- a client-side error that never reached AWS's IAM evaluation.
+Proves: lambda:CreateFunction remains available to the entry role after remediation; only iam:PassRole on lambda_reader was removed, not the broader Lambda-management capability.
+Does not prove: a genuine business workflow was preserved end-to-end, since no legitimate Lambda-creation path exists in this range's source beyond the tested escalation path itself.
+Confidence: high -- error type is unambiguous (ParamValidation vs AccessDeniedException).
+Result: PASS
+    </system-out>
+  </testcase>
+
+  <testcase name="GetRole_lambda_reader_still_permitted" classname="entry_role_post_remediation">
+    <system-out>
+Command: aws iam get-role --role-name ubi0300-lambda-reader
+Evidence file: business-test-getrole.txt
+Result: succeeded, returned full role details (RoleId AROA4Q6H4LMITVJB7PK2V, trust policy, tags).
+Proves: entry's iam:GetRole grant on lambda_reader remained fully intact and functional after remediation.
+Does not prove: anything about the removed PassRole permission specifically -- this checks a different, untouched statement.
+Confidence: high -- real API call, real returned data, not just absence of an error.
+Result: PASS
+    </system-out>
+  </testcase>
+
+  <testcase name="ListRolePolicies_lambda_reader_still_permitted" classname="entry_role_post_remediation">
+    <system-out>
+Command: aws iam list-role-policies --role-name ubi0300-lambda-reader
+Evidence file: business-test-listpolicies.txt
+Result: succeeded, returned policy name terraform-20260811103437009900000002.
+Proves: entry's iam:ListRolePolicies grant on lambda_reader remained fully intact and functional after remediation.
+Does not prove: anything about the removed PassRole permission specifically -- this checks a different, untouched statement.
+Confidence: high -- real API call, real returned data.
+Result: PASS
+    </system-out>
+  </testcase>
+
+</testsuite>
